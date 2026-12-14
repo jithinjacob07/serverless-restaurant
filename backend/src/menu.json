@@ -1,0 +1,14 @@
+[
+  {"id": "appam-stew", "name": "Appam with Vegetable Stew", "category": "Mains", "price": 180, "veg": true, "description": "Lacy rice hoppers with a mild coconut-milk stew."},
+  {"id": "kerala-parotta-chicken", "name": "Parotta & Chicken Curry", "category": "Mains", "price": 240, "veg": false, "description": "Flaky layered parotta with a spicy Kerala-style chicken curry."},
+  {"id": "fish-moilee", "name": "Fish Moilee with Rice", "category": "Mains", "price": 290, "veg": false, "description": "Seer fish simmered in coconut milk, turmeric and green chillies."},
+  {"id": "puttu-kadala", "name": "Puttu & Kadala Curry", "category": "Mains", "price": 150, "veg": true, "description": "Steamed rice cylinders with black chickpea curry."},
+  {"id": "beef-fry", "name": "Beef Ularthiyathu", "category": "Mains", "price": 260, "veg": false, "description": "Slow-roasted beef with coconut slivers and curry leaves."},
+  {"id": "sadya-mini", "name": "Mini Sadya", "category": "Mains", "price": 220, "veg": true, "description": "Rice with sambar, avial, thoran, pickle and payasam."},
+  {"id": "banana-chips", "name": "Banana Chips", "category": "Snacks", "price": 60, "veg": true, "description": "Crisp nendran banana chips fried in coconut oil."},
+  {"id": "pazhampori", "name": "Pazhampori (3 pcs)", "category": "Snacks", "price": 70, "veg": true, "description": "Ripe banana fritters."},
+  {"id": "parippu-vada", "name": "Parippu Vada (3 pcs)", "category": "Snacks", "price": 60, "veg": true, "description": "Crunchy lentil fritters with onion and ginger."},
+  {"id": "sulaimani", "name": "Sulaimani Tea", "category": "Drinks", "price": 40, "veg": true, "description": "Spiced black tea with lemon."},
+  {"id": "lime-juice", "name": "Fresh Lime Soda", "category": "Drinks", "price": 50, "veg": true, "description": "Sweet, salted or mixed."},
+  {"id": "palada", "name": "Palada Payasam", "category": "Desserts", "price": 90, "veg": true, "description": "Rice flakes cooked slowly in sweetened milk."}
+]
