@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spice Route Kitchen · Order online</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap row">
+    <a class="brand" href="#">Spice Route Kitchen</a>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#track">Track order</a>
+      <button id="cartBtn" class="pill">Cart <span id="cartCount">0</span></button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Kerala home cooking, delivered hot.</h1>
+    <p>Appam, puttu, fish moilee and a proper Sulaimani. Free delivery on orders over ₹500.</p>
+    <a class="btn" href="#menu">See the menu</a>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="menu">
+    <div class="row head">
+      <h2>Menu</h2>
+      <label class="veg"><input type="checkbox" id="vegOnly"> Veg only</label>
+    </div>
+    <p id="menuStatus" class="muted">Loading menu…</p>
+    <div id="menuList"></div>
+  </section>
+
+  <section id="track" class="card">
+    <h2>Track your order</h2>
+    <form id="trackForm" class="row">
+      <input id="trackId" placeholder="Order code, e.g. 3FA9C21B" maxlength="8" required>
+      <button class="btn" type="submit">Track</button>
+    </form>
+    <div id="trackResult"></div>
+  </section>
+</main>
+
+<div id="drawer" class="overlay" hidden>
+  <aside class="panel" role="dialog" aria-label="Your order">
+    <div class="row"><h2>Your order</h2><button class="x" id="closeCart" aria-label="Close">✕</button></div>
+    <ul id="cartLines"></ul>
+    <dl class="sum">
+      <dt>Subtotal</dt><dd id="subtotal">₹0</dd>
+      <dt>Delivery</dt><dd id="delivery">₹0</dd>
+      <dt class="t">Total</dt><dd class="t" id="total">₹0</dd>
+    </dl>
+    <form id="orderForm">
+      <label for="name">Name</label><input id="name" required minlength="2" maxlength="60">
+      <label for="phone">Mobile number</label><input id="phone" type="tel" required placeholder="10-digit mobile">
+      <label for="address">Delivery address</label><textarea id="address" rows="3" required minlength="5"></textarea>
+      <p id="orderError" class="error" role="alert"></p>
+      <button class="btn" id="placeBtn" type="submit">Place order</button>
+    </form>
+    <div id="placed" hidden></div>
+  </aside>
+</div>
+
+<footer class="wrap muted">Spice Route Kitchen is a demo project by Jithin Jacob Mathew · AWS Lambda, API Gateway, DynamoDB, S3, CloudFront</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
